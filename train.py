@@ -98,6 +98,7 @@ def main():
     brax_env.cfg = {}
 
     cfg_dict = build_runner_cfg(raw_env.observation_size)
+    cfg_dict["algorithm"]["entropy_coef"] = 0.02
     cfg_dict["seed"] = args.seed
     cfg_dict["max_iterations"] = args.max_iters
     cfg_dict["save_interval"] = args.save_interval
